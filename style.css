@@ -45,3 +45,12 @@ ul {
     grid-template-columns: 250px minmax(0, 1fr) 320px;
     min-height: 100vh;
 }
+
+.sidebar {
+    background: var(--sidebar-bg);
+    padding: 30px 20px;
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
