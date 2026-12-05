@@ -39,3 +39,9 @@ a {
 ul {
     list-style: none;
 }
+
+.app {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr) 320px;
+    min-height: 100vh;
+}
