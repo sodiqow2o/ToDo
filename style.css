@@ -152,3 +152,25 @@ ul {
     align-items: center;
     cursor: pointer;
 }
+
+.main-content{
+    padding: 32px;
+    background: var(--background);
+    min-width: 0;
+}
+
+.header{
+    margin-bottom: 28px;
+}
+
+header h1{
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+header p{
+    font-size: 15px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
