@@ -221,3 +221,113 @@ header p{
 .add-btn:hover{
     background: #5839D0;
 }
+
+.today,
+.upcoming,
+.completed{
+    margin-bottom: 30px;
+}
+
+.section-title{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.section-title i,
+.section-title svg{
+    color: var(--primary);
+
+}
+
+.task-list{
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(30, 20, 80, 0.03);
+}
+
+.task-item{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 16px;
+    border-bottom: 1px solid var(--border);
+    transition: 0.2s;
+}
+
+.task-item:last-child{
+    border-bottom: none;
+}
+
+.task-item:hover{
+    background: #FAF9FF;
+}
+
+.task-item input[type="checkbox"]{
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+.task-name{
+    font-size: 14px;
+    font-weight: 500;
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.task-category{
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.work{
+    background: #DBEAFE;
+    color: #2563EB;
+}
+
+.study{
+    background: #EDE9FE;
+    color: #6C4CE5;
+}
+
+.personal{
+    background: #FCE7F3;
+    color: #DB2777;
+}
+
+.task-item{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-secondary);
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.favorite-btn{
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    font-size: 20px;
+}
+
+.favorite-btn:hover,
+.favorite-btn:active{
+    color: #F5B942;
+}
+
+.completed .task-name,
+.task-item.done .task-name{
+    text-decoration: line-through;
+    color: var(--text-secondary);
+}
